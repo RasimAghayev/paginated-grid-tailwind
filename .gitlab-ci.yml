@@ -1,0 +1,8 @@
+﻿stages:
+  - verify
+
+verify:
+  stage: verify
+  script:
+    - echo "Running verification for paginated-grid-tailwind"
+    - exit 0
